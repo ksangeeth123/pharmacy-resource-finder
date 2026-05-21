@@ -1,0 +1,6 @@
+{
+  "name": "Pharmacy Resource Finder",
+  "description": "An essential search companion for pharmacy students to instantly retrieve curated drug info, research resources, and educational videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
